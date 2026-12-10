@@ -1,0 +1,84 @@
+{
+  "record_kind": "Public scientific transcription of an existing historical secondary protocol, not a new preregistration",
+  "original_protocol_sha256": "3652db4879ab85a3f72e2cc4a09ada6da46ac6ff9588a99a886421a1ee8e4650",
+  "original_statistical_scope_sha256": "a34f3db3d6d714b014d76fb8f54a79af125d125676a91c27bbce5df962c776e6",
+  "secondary_after_original_confirmation": true,
+  "independent_confirmation_claimed": false,
+  "guard_sensitivity": {
+    "original_geometries": 1024,
+    "windows": [
+      [
+        "1/32",
+        "31/32"
+      ],
+      [
+        "1/8",
+        "7/8"
+      ]
+    ],
+    "reuse": "Exact original saved trees, ceilings, initial lower bounds and active sets",
+    "one_assignment_per_active_leaf_per_arm": true,
+    "all_windows_reported": true
+  },
+  "tolerance_sensitivity": {
+    "original_geometries": 1024,
+    "epsilons": [
+      "1e-5",
+      "1e-7"
+    ],
+    "tree_rule": "Rebuild a common tree for each tolerance, shared by both arms",
+    "max_splits": 12,
+    "baseline_closed_cases_in_denominator": true
+  },
+  "scaling": {
+    "distribution": "PG-NEW-v1-EXT-48-64",
+    "families": [
+      "grid",
+      "packomania"
+    ],
+    "sizes": [
+      48,
+      64
+    ],
+    "pairs_per_family_size_stratum": 64,
+    "pairs_total": 256,
+    "targeted_extension_not_original_distribution": true,
+    "source_payloads_not_redistributed": true
+  },
+  "retention": {
+    "historical_cases": 80,
+    "saved_full_proofs": 240,
+    "split_budgets": [
+      12,
+      16,
+      20
+    ],
+    "methods": [
+      "raw",
+      "intersect with 12-split bracket",
+      "retain all checked intervals"
+    ],
+    "new_timed_online_implementation_claimed": false
+  },
+  "statistics": {
+    "paired_counts": [
+      "both",
+      "peak_only",
+      "guard_only",
+      "neither"
+    ],
+    "effect": "Paired difference with equal stratum weights",
+    "CI": "Approximate nominal 95% paired stratified t-Wald, df63",
+    "tests": "Secondary exact two-sided McNemar, unadjusted for five comparisons",
+    "p_values_descriptive": true,
+    "posterior_probability_claimed": false
+  },
+  "original_resource_caps": {
+    "CPU_seconds": 7200,
+    "wall_seconds": 10800,
+    "per_case_wall_seconds": 120,
+    "output_bytes": 1073741824
+  },
+  "outcome_dependent_exclusions_seed_replacement_or_resource_amendment_allowed": false,
+  "original_scientific_records_modified": false
+}

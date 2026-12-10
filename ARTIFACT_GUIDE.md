@@ -7,6 +7,7 @@
 | Confirmation outcomes and original record/hash index | experiments/peak_guard_confirmation/per_case.csv and cases.jsonl |
 | Exported initially-open statuses | paired_analysis_input.json |
 | Scientific design, original config and resource-only R1 | protocols/ |
+| Secondary window/tolerance/scaling and retention protocol | protocols/ROBUSTNESS_DESIGN.json |
 | Aggregate fixed-query bounds | summaries/fixed_query_bounds.json |
 | Aggregate continuous-domain bounds | summaries/continuous_bounds.json |
 | LLM records | experiments/teacher_revision_20261208/gpu_result_v3/taimma_gpu_results/records.jsonl, LLM_Certified_Packing_Duong/results/model_routing*.json, experiments/novelty_pilot/model_calls.json |
