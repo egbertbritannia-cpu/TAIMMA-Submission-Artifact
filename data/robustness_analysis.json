@@ -1,0 +1,497 @@
+{
+  "guard_32": {
+    "N": 1024,
+    "counts": {
+      "both": 912,
+      "peak_only": 13,
+      "guard_only": 1,
+      "neither": 98
+    },
+    "peak_closed": 925,
+    "guard_closed": 913,
+    "delta": 0.01171875,
+    "approx_nominal_t63_CI95": [
+      0.004466731648620175,
+      0.018970768351379827
+    ],
+    "paired_stratified_se": 0.00362902027811136,
+    "exact_mcnemar_two_sided": 0.0018310546875,
+    "secondary_unadjusted": true,
+    "families": {
+      "grid": {
+        "neither": 25,
+        "both": 227,
+        "guard_only": 1,
+        "peak_only": 3
+      },
+      "uniform": {
+        "both": 245,
+        "neither": 8,
+        "peak_only": 3
+      },
+      "cluster": {
+        "both": 254,
+        "neither": 2
+      },
+      "packomania": {
+        "both": 186,
+        "neither": 63,
+        "peak_only": 7
+      }
+    },
+    "strata": {
+      "0": {
+        "n": 64,
+        "net": -1
+      },
+      "1": {
+        "n": 64,
+        "net": 0
+      },
+      "2": {
+        "n": 64,
+        "net": 0
+      },
+      "3": {
+        "n": 64,
+        "net": 3
+      },
+      "4": {
+        "n": 64,
+        "net": 0
+      },
+      "5": {
+        "n": 64,
+        "net": 1
+      },
+      "6": {
+        "n": 64,
+        "net": 1
+      },
+      "7": {
+        "n": 64,
+        "net": 1
+      },
+      "8": {
+        "n": 64,
+        "net": 0
+      },
+      "9": {
+        "n": 64,
+        "net": 0
+      },
+      "10": {
+        "n": 64,
+        "net": 0
+      },
+      "11": {
+        "n": 64,
+        "net": 0
+      },
+      "12": {
+        "n": 64,
+        "net": 2
+      },
+      "13": {
+        "n": 64,
+        "net": 1
+      },
+      "14": {
+        "n": 64,
+        "net": 2
+      },
+      "15": {
+        "n": 64,
+        "net": 2
+      }
+    },
+    "full_proofs_checked": 3072,
+    "point_witnesses_checked": 1258,
+    "wall_s": 47.11000000000013
+  },
+  "guard_8": {
+    "N": 1024,
+    "counts": {
+      "both": 846,
+      "peak_only": 79,
+      "guard_only": 1,
+      "neither": 98
+    },
+    "peak_closed": 925,
+    "guard_closed": 847,
+    "delta": 0.076171875,
+    "approx_nominal_t63_CI95": [
+      0.05956906150177341,
+      0.09277468849822659
+    ],
+    "paired_stratified_se": 0.008308300384719976,
+    "exact_mcnemar_two_sided": 1.3400325923359048e-22,
+    "secondary_unadjusted": true,
+    "families": {
+      "grid": {
+        "neither": 25,
+        "peak_only": 27,
+        "both": 203,
+        "guard_only": 1
+      },
+      "uniform": {
+        "both": 223,
+        "peak_only": 25,
+        "neither": 8
+      },
+      "cluster": {
+        "both": 253,
+        "peak_only": 1,
+        "neither": 2
+      },
+      "packomania": {
+        "both": 167,
+        "peak_only": 26,
+        "neither": 63
+      }
+    },
+    "strata": {
+      "0": {
+        "n": 64,
+        "net": 4
+      },
+      "1": {
+        "n": 64,
+        "net": 7
+      },
+      "2": {
+        "n": 64,
+        "net": 4
+      },
+      "3": {
+        "n": 64,
+        "net": 11
+      },
+      "4": {
+        "n": 64,
+        "net": 3
+      },
+      "5": {
+        "n": 64,
+        "net": 7
+      },
+      "6": {
+        "n": 64,
+        "net": 8
+      },
+      "7": {
+        "n": 64,
+        "net": 7
+      },
+      "8": {
+        "n": 64,
+        "net": 1
+      },
+      "9": {
+        "n": 64,
+        "net": 0
+      },
+      "10": {
+        "n": 64,
+        "net": 0
+      },
+      "11": {
+        "n": 64,
+        "net": 0
+      },
+      "12": {
+        "n": 64,
+        "net": 8
+      },
+      "13": {
+        "n": 64,
+        "net": 5
+      },
+      "14": {
+        "n": 64,
+        "net": 4
+      },
+      "15": {
+        "n": 64,
+        "net": 9
+      }
+    },
+    "full_proofs_checked": 3072,
+    "point_witnesses_checked": 1258,
+    "wall_s": 51.09299999999985
+  },
+  "epsilon_1e5": {
+    "N": 1024,
+    "counts": {
+      "both": 964,
+      "peak_only": 5,
+      "guard_only": 4,
+      "neither": 51
+    },
+    "peak_closed": 969,
+    "guard_closed": 968,
+    "delta": 0.0009765625,
+    "approx_nominal_t63_CI95": [
+      -0.004826094044213832,
+      0.006779219044213832
+    ],
+    "paired_stratified_se": 0.002903737586634889,
+    "exact_mcnemar_two_sided": 1.0,
+    "secondary_unadjusted": true,
+    "families": {
+      "grid": {
+        "neither": 10,
+        "both": 241,
+        "guard_only": 3,
+        "peak_only": 2
+      },
+      "uniform": {
+        "both": 251,
+        "neither": 3,
+        "peak_only": 2
+      },
+      "cluster": {
+        "both": 254,
+        "neither": 2
+      },
+      "packomania": {
+        "both": 218,
+        "neither": 36,
+        "peak_only": 1,
+        "guard_only": 1
+      }
+    },
+    "strata": {
+      "0": {
+        "n": 64,
+        "net": -3
+      },
+      "1": {
+        "n": 64,
+        "net": 0
+      },
+      "2": {
+        "n": 64,
+        "net": 0
+      },
+      "3": {
+        "n": 64,
+        "net": 2
+      },
+      "4": {
+        "n": 64,
+        "net": 0
+      },
+      "5": {
+        "n": 64,
+        "net": 0
+      },
+      "6": {
+        "n": 64,
+        "net": 0
+      },
+      "7": {
+        "n": 64,
+        "net": 2
+      },
+      "8": {
+        "n": 64,
+        "net": 0
+      },
+      "9": {
+        "n": 64,
+        "net": 0
+      },
+      "10": {
+        "n": 64,
+        "net": 0
+      },
+      "11": {
+        "n": 64,
+        "net": 0
+      },
+      "12": {
+        "n": 64,
+        "net": 1
+      },
+      "13": {
+        "n": 64,
+        "net": 0
+      },
+      "14": {
+        "n": 64,
+        "net": -1
+      },
+      "15": {
+        "n": 64,
+        "net": 0
+      }
+    },
+    "full_proofs_checked": 3072,
+    "point_witnesses_checked": 658,
+    "wall_s": 367.5790000000002
+  },
+  "epsilon_1e7": {
+    "N": 1024,
+    "counts": {
+      "both": 730,
+      "peak_only": 30,
+      "guard_only": 1,
+      "neither": 263
+    },
+    "peak_closed": 760,
+    "guard_closed": 731,
+    "delta": 0.0283203125,
+    "approx_nominal_t63_CI95": [
+      0.017668306450371873,
+      0.03897231854962813
+    ],
+    "paired_stratified_se": 0.005330425832321603,
+    "exact_mcnemar_two_sided": 2.9802322387695312e-08,
+    "secondary_unadjusted": true,
+    "families": {
+      "grid": {
+        "neither": 85,
+        "both": 158,
+        "guard_only": 1,
+        "peak_only": 12
+      },
+      "uniform": {
+        "both": 205,
+        "neither": 43,
+        "peak_only": 8
+      },
+      "cluster": {
+        "both": 248,
+        "peak_only": 2,
+        "neither": 6
+      },
+      "packomania": {
+        "both": 119,
+        "neither": 129,
+        "peak_only": 8
+      }
+    },
+    "strata": {
+      "0": {
+        "n": 64,
+        "net": -1
+      },
+      "1": {
+        "n": 64,
+        "net": 4
+      },
+      "2": {
+        "n": 64,
+        "net": 1
+      },
+      "3": {
+        "n": 64,
+        "net": 7
+      },
+      "4": {
+        "n": 64,
+        "net": 1
+      },
+      "5": {
+        "n": 64,
+        "net": 1
+      },
+      "6": {
+        "n": 64,
+        "net": 3
+      },
+      "7": {
+        "n": 64,
+        "net": 3
+      },
+      "8": {
+        "n": 64,
+        "net": 0
+      },
+      "9": {
+        "n": 64,
+        "net": 1
+      },
+      "10": {
+        "n": 64,
+        "net": 0
+      },
+      "11": {
+        "n": 64,
+        "net": 1
+      },
+      "12": {
+        "n": 64,
+        "net": 2
+      },
+      "13": {
+        "n": 64,
+        "net": 1
+      },
+      "14": {
+        "n": 64,
+        "net": 2
+      },
+      "15": {
+        "n": 64,
+        "net": 3
+      }
+    },
+    "full_proofs_checked": 3072,
+    "point_witnesses_checked": 1342,
+    "wall_s": 414.1880000000001
+  },
+  "scaling": {
+    "N": 256,
+    "counts": {
+      "both": 136,
+      "peak_only": 18,
+      "guard_only": 0,
+      "neither": 102
+    },
+    "peak_closed": 154,
+    "guard_closed": 136,
+    "delta": 0.0703125,
+    "approx_nominal_t63_CI95": [
+      0.03826298086670928,
+      0.10236201913329071
+    ],
+    "paired_stratified_se": 0.016038066811607046,
+    "exact_mcnemar_two_sided": 7.62939453125e-06,
+    "secondary_unadjusted": true,
+    "families": {
+      "grid": {
+        "both": 77,
+        "peak_only": 11,
+        "neither": 40
+      },
+      "packomania": {
+        "neither": 62,
+        "both": 59,
+        "peak_only": 7
+      }
+    },
+    "strata": {
+      "0": {
+        "n": 64,
+        "net": 6
+      },
+      "1": {
+        "n": 64,
+        "net": 5
+      },
+      "2": {
+        "n": 64,
+        "net": 5
+      },
+      "3": {
+        "n": 64,
+        "net": 2
+      }
+    },
+    "full_proofs_checked": 768,
+    "point_witnesses_checked": 576,
+    "wall_s": 698.6880000000006
+  }
+}

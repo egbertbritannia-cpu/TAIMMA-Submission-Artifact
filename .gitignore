@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+REPLAY_RESULT.json
+secondary_replay/
+external_inputs/
+.venv/
+*.zip
+*.pdf
+*.tex
+*.bib
+*.cls
+*.bst

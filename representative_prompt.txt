@@ -1,0 +1,5 @@
+<|im_start|>system
+Choose a certificate route.<|im_end|>
+<|im_start|>user
+Radius-sum proof in a unit square. Target gap 0.001. 8 disks, 3 paths, minimum initial separation 0.3153, maximum center displacement 0.1164. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>
+<|im_start|>assistant

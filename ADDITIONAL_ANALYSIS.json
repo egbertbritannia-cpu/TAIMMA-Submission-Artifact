@@ -1,0 +1,30 @@
+{
+  "scope": "Descriptive secondary summaries only; no separate pre/post-R1 hypothesis tests; no new solver/model calls",
+  "R1_counts": {
+    "pre_R1_924": {
+      "N": 924,
+      "both": 825,
+      "peak_only": 24,
+      "guard_only": 1,
+      "neither": 74
+    },
+    "R1_100": {
+      "N": 100,
+      "both": 70,
+      "peak_only": 6,
+      "guard_only": 0,
+      "neither": 24
+    }
+  },
+  "TV": {
+    "label_pre": 0.44704913785049855,
+    "label_post": 0.45709179038854525,
+    "order_pre": 0.5681254562486903,
+    "order_post": 0.5864725935143522
+  },
+  "TV_probability_source": "Pre: recomputed float64 softmax of saved restricted A/B/C logits at T=.7; post: logged float32 nucleus-normalized probabilities. Both remapped to semantic routes before 90-pair within-request/seed averaging, then 160-group equal averaging.",
+  "pre_probability_max_abs_difference_vs_logged_float32": 8.447405791534024e-07,
+  "max_same_prompt_cross_seed_pre_TV": 0.0,
+  "calls": 5760,
+  "request_seed_groups": 160
+}

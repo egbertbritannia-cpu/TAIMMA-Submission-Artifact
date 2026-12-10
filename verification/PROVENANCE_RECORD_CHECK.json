@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "historical_protocol_and_amendment_hashes_match_original_freezes": true,
+  "original_924_index_prefix_copied_byte_identically": true,
+  "retained_rows_match_final_index_prefix": true,
+  "new_public_transcriptions_not_misrepresented_as_original_frozen_files": true,
+  "original_scientific_data_or_code_changed": false,
+  "normalized_prompt_provenance_statement_corrected": true
+}

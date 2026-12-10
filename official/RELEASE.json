@@ -1,0 +1,16 @@
+{
+  "distribution": "Final public-output replay artifact",
+  "archive": "TAIMMA_Public_Output_Artifact.zip",
+  "archive_sha256": "96d329809ee5fd86a9bfc2c51ab357337755eb7aad4a1161f3323502b7496542",
+  "core_files": 59,
+  "inherited_bank_source_distributed": false,
+  "input_coordinates_distributed": false,
+  "geometric_certificate_bodies_distributed": false,
+  "default_verification": "PASS_PUBLIC_SCOPE, not geometric validation",
+  "geometric_verification_prerequisites": [
+    "Original hash-pinned saved certificate records",
+    "Original confirmation geometry",
+    "Development geometry for continuous/point checks"
+  ],
+  "history_imported": false
+}

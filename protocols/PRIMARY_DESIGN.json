@@ -1,0 +1,49 @@
+{
+  "record_kind": "Public scientific transcription of an unchanged historical source record, not a newly preregistered document",
+  "original_protocol_sha256": "689e515b01069595e411a0b1e43d16a8887b39b4e0028c2a4713b7d3f91abb88",
+  "original_config_sha256": "dc6f35baf1f25f63a07c07a410cb2d2410b7463e73e7f69fb6b8907d84b0200e",
+  "historical_freeze_sha256": "f63ce7effaddab03e322bf7e105971ec7a82b6a6cc045f33fdc4420939645fca",
+  "historical_freeze_timestamp_UTC": "2026-12-05T17:14:32.326036+00:00",
+  "run_id": "PG-CONFIRM-v1",
+  "distribution": "PG-NEW-v1",
+  "N": 1024,
+  "strata": 16,
+  "cases_per_stratum": 64,
+  "families": [
+    "grid",
+    "uniform",
+    "cluster",
+    "packomania"
+  ],
+  "sizes": [
+    8,
+    16,
+    24,
+    32
+  ],
+  "stratum_weights": "1/16 each",
+  "seed_rule": "2061206000 + 64*h + r, r=0..63, original effective-seed schedule is public in config/case_schedule.json",
+  "primary_estimand": "Equally weighted mean of within-stratum paired closure differences D=Y_peak-Y_guard, including initially closed cases",
+  "closure_rule": "Geometrically accepted proof and (upper_units-lower_units)*1000000 <= 2*2^40",
+  "primary_estimator": "mean_h mean_r D_hr",
+  "variance_estimator": "sum_h sample_variance(D_h)/(16^2*64)",
+  "test": "stratified paired-mean t-Wald",
+  "reference_df": 63,
+  "alpha_two_sided": 0.05,
+  "CI": "estimate +/- t_(63,.975)*SE, clipped to [-1,1]",
+  "zero_SE_rule": "p=1 and CI=[-1,1]",
+  "power_planning": {
+    "target_true_effect_against_zero": 0.03,
+    "target_power": 0.8,
+    "planning_mean_discordance_upper": 0.1,
+    "not_a_minimum_benefit_test": true
+  },
+  "matched_comparison": "Same saved trees, ceilings, initial witnesses, active leaves and one probe assignment per active leaf. No adaptive-tree comparison. Guard redirects local peaks outside [1/16,15/16] to midpoint before shared dyadic snapping.",
+  "sample_rules": "All 1024 valid pairs required. Baseline closures remain included. No outcome-based exclusions or seed replacements. Pilot excluded from primary confirmation.",
+  "original_resource_caps": {
+    "CPU_seconds": 1800,
+    "wall_seconds": 2400
+  },
+  "original_scientific_records_modified": false,
+  "raw_private_protocol_and_frozen_third_party_payloads_distributed": false
+}

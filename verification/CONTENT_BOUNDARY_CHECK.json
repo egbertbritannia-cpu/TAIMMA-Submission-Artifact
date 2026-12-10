@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "files_scanned": 55,
+  "JSON_nodes_scanned": 251474,
+  "excluded_source_raw_payload_and_certificate_hashes_checked": 1049,
+  "input_coordinate_fields_found": 0,
+  "per_disk_radii_witness_vectors_permutations_caps_or_proof_bodies_found": 0,
+  "old_bank_data_and_history_copied": false,
+  "original_3533_local_scientific_hashes_unchanged": true,
+  "earlier_certificate_component_disclosure_review": "Saturated wall caps in earlier geometric records can expose quantized coordinate components. Such certificate bodies are external, not public.",
+  "limitations": "No theorem of non-inference from arbitrary aggregate outputs or external information is asserted. Initial research-use rights are not established by this content audit."
+}

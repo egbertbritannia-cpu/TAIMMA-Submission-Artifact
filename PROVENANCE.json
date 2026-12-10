@@ -1,0 +1,16 @@
+{
+  "distribution": "Public numerical replay and checking code, external certificates and geometry required for geometric verification",
+  "no_old_Git_objects_imported": true,
+  "omitted": [
+    "Inherited bank implementation and frozen copies",
+    "Raw Packomania inputs and coordinate-bearing manifests",
+    "Per-disk certificate bodies, point ledgers, radius/witness vectors, permutations and cap coefficients capable of revealing center-coordinate components",
+    "Old ZIPs, model weights, dependency binaries and manuscript",
+    "Internal author instructions"
+  ],
+  "retained": "Project checking/statistical/generator code, numeric outcome/timing ledgers, aggregate bound summaries, experimental prompts/logits, original source hashes, external input specifications and scientific protocol/R1 provenance",
+  "original_scientific_results_changed": false,
+  "original_local_evidence_preserved": true,
+  "protocol_and_R1_record_kind": "Public scientific transcriptions with original hash pins, not new preregistrations. Original config and retained-index prefix copied byte-identically.",
+  "reconstruction_review": "Earlier geometric records can expose quantized coordinate components via saturated wall caps. Those record bodies are withheld, rather than described as coordinate-free. This does not assert a general non-inference theorem for all aggregate statistics."
+}

@@ -1,0 +1,77 @@
+{
+  "conditional": {
+    "status": "POST_HOC_SECONDARY",
+    "estimand": "E[D | baseline initially open] under the original equally weighted 16-stratum PG-NEW-v1 distribution",
+    "estimator": "sum_h mean_h(D) / sum_h mean_h(O), equal original stratum sample sizes, equals 29/581",
+    "open_cases": 581,
+    "peak_closed": 482,
+    "guard_closed": 453,
+    "delta": 0.04991394148020654,
+    "bootstrap": "20,000 paired stratified multinomial resamples of all 64 original case records in each of 16 strata, preserving (O,D), recomputing ratio each draw",
+    "seed": 20261210,
+    "replicates": 20000,
+    "percentile_ci95": [
+      0.03236797274275979,
+      0.06884681583476764
+    ],
+    "zero_open_draws": 0,
+    "does_not_replace_primary": true
+  },
+  "pre_R1": {
+    "N": 924,
+    "peak_only": 24,
+    "guard_only": 1,
+    "net": 23,
+    "descriptive_pooled_delta": 0.024891774891774892,
+    "exact_two_sided_sign_p": 1.5497207641601562e-06,
+    "nonrandom_ordered_subset": true,
+    "not_independent_confirmation": true
+  },
+  "Welch_Satterthwaite": {
+    "df": 450.59683386642683,
+    "delta": 0.0283203125,
+    "se": 0.005281927505823353,
+    "ci95": [
+      0.01794004331709188,
+      0.03870058168290812
+    ],
+    "p_two_sided": 1.319338179434199e-07,
+    "zero_variance_strata": 5
+  },
+  "locked_primary_unchanged": true,
+  "new_solver_calls": 0,
+  "new_inference_calls": 0,
+  "LLM": {
+    "Qwen_0_5B": {
+      "calls": 128,
+      "requests": 32,
+      "token_changes": 32,
+      "semantic_route_changes": 32,
+      "token_counts_per_panel": [
+        {
+          "B": 32
+        },
+        {
+          "B": 32
+        },
+        {
+          "B": 25,
+          "A": 7
+        },
+        {
+          "A": 32
+        }
+      ]
+    },
+    "Smol_360M": {
+      "calls": 128,
+      "all_tokens": "A",
+      "constant_token": true,
+      "semantic_routes_vary_with_label_mapping": true
+    }
+  },
+  "source_hashes": {
+    "experiments/peak_guard_confirmation/per_case.csv": "5eed6853750a3c05c375e4caa2e887743662f6f475e828ace652539ead0c061f",
+    "experiments/peak_guard_confirmation/analysis.json": "04f3bf12e608e6c1dbf39f8eb0cf8fdc6cd58018403b63134e5596b146143ba8"
+  }
+}

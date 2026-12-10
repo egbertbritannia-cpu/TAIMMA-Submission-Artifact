@@ -1,0 +1,898 @@
+[
+  {
+    "panel": "original",
+    "id": "grid-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "grid-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "grid-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "grid-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "grid-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "grid-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "grid-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "grid-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "uniform-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "uniform-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "uniform-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "uniform-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "uniform-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "uniform-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "uniform-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "uniform-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "cluster-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "cluster-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "cluster-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "cluster-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "cluster-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "cluster-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "cluster-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "cluster-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "packomania-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "packomania-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "packomania-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "packomania-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "packomania-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "packomania-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "packomania-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "original",
+    "id": "packomania-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_swapped",
+    "id": "grid-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "grid-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "grid-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "grid-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "grid-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "grid-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "grid-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "grid-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "uniform-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "uniform-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "uniform-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "uniform-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "uniform-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "uniform-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "uniform-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "uniform-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "cluster-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "cluster-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "cluster-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "cluster-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "cluster-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "cluster-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "cluster-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "cluster-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "packomania-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "packomania-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "packomania-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "packomania-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "packomania-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "packomania-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "packomania-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped",
+    "id": "packomania-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_reverse",
+    "id": "grid-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "grid-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "grid-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "grid-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "grid-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "grid-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "grid-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "grid-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "uniform-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "uniform-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "uniform-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "uniform-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "uniform-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "uniform-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "uniform-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "uniform-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "cluster-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "cluster-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "cluster-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "cluster-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "cluster-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "cluster-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "cluster-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "cluster-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "packomania-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "packomania-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "packomania-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "packomania-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "packomania-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "packomania-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "packomania-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_reverse",
+    "id": "packomania-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "tolerance_route"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "grid-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "grid-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "grid-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "grid-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "grid-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "grid-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "grid-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "grid-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "uniform-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "uniform-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "uniform-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "uniform-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "uniform-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "uniform-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "uniform-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "uniform-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "cluster-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "cluster-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "cluster-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "cluster-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "cluster-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "cluster-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "cluster-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "cluster-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "packomania-8-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "packomania-8-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "packomania-16-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "packomania-16-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "packomania-24-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "packomania-24-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "packomania-32-6024",
+    "tolerance": 0.001,
+    "choice": "A",
+    "route": "bank12"
+  },
+  {
+    "panel": "_swapped_reverse",
+    "id": "packomania-32-6024",
+    "tolerance": 0.0001,
+    "choice": "A",
+    "route": "bank12"
+  }
+]

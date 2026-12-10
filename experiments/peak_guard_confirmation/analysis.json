@@ -1,0 +1,292 @@
+{
+  "run_id": "PG-CONFIRM-v1",
+  "distribution": "PG-NEW-v1",
+  "analysis_population": "confirmation batch only",
+  "N": 1024,
+  "table": {
+    "valid": 1024,
+    "both": 895,
+    "peak_only": 30,
+    "guard_only": 1,
+    "neither": 98
+  },
+  "valid_batch": true,
+  "invalid": 0,
+  "primary": {
+    "delta": 0.0283203125,
+    "se": 0.005281927505823353,
+    "t": 5.361738204240157,
+    "df": 63,
+    "critical_t": 1.9983405425207268,
+    "primary_p_two_sided": 1.2483417279222667e-06,
+    "primary_ci95": [
+      0.01776522262245781,
+      0.03887540237754219
+    ],
+    "claim_A": true,
+    "claim_B": false
+  },
+  "decision": "A_SUPPORTED_B_NOT_ESTABLISHED",
+  "strata": [
+    {
+      "stratum": 0,
+      "family": "grid",
+      "n": 8,
+      "valid": 64,
+      "both": 46,
+      "peak_only": 0,
+      "guard_only": 1,
+      "neither": 17
+    },
+    {
+      "stratum": 1,
+      "family": "grid",
+      "n": 16,
+      "valid": 64,
+      "both": 60,
+      "peak_only": 2,
+      "guard_only": 0,
+      "neither": 2
+    },
+    {
+      "stratum": 2,
+      "family": "grid",
+      "n": 24,
+      "valid": 64,
+      "both": 62,
+      "peak_only": 1,
+      "guard_only": 0,
+      "neither": 1
+    },
+    {
+      "stratum": 3,
+      "family": "grid",
+      "n": 32,
+      "valid": 64,
+      "both": 51,
+      "peak_only": 8,
+      "guard_only": 0,
+      "neither": 5
+    },
+    {
+      "stratum": 4,
+      "family": "uniform",
+      "n": 8,
+      "valid": 64,
+      "both": 62,
+      "peak_only": 0,
+      "guard_only": 0,
+      "neither": 2
+    },
+    {
+      "stratum": 5,
+      "family": "uniform",
+      "n": 16,
+      "valid": 64,
+      "both": 62,
+      "peak_only": 1,
+      "guard_only": 0,
+      "neither": 1
+    },
+    {
+      "stratum": 6,
+      "family": "uniform",
+      "n": 24,
+      "valid": 64,
+      "both": 59,
+      "peak_only": 2,
+      "guard_only": 0,
+      "neither": 3
+    },
+    {
+      "stratum": 7,
+      "family": "uniform",
+      "n": 32,
+      "valid": 64,
+      "both": 59,
+      "peak_only": 3,
+      "guard_only": 0,
+      "neither": 2
+    },
+    {
+      "stratum": 8,
+      "family": "cluster",
+      "n": 8,
+      "valid": 64,
+      "both": 64,
+      "peak_only": 0,
+      "guard_only": 0,
+      "neither": 0
+    },
+    {
+      "stratum": 9,
+      "family": "cluster",
+      "n": 16,
+      "valid": 64,
+      "both": 64,
+      "peak_only": 0,
+      "guard_only": 0,
+      "neither": 0
+    },
+    {
+      "stratum": 10,
+      "family": "cluster",
+      "n": 24,
+      "valid": 64,
+      "both": 63,
+      "peak_only": 0,
+      "guard_only": 0,
+      "neither": 1
+    },
+    {
+      "stratum": 11,
+      "family": "cluster",
+      "n": 32,
+      "valid": 64,
+      "both": 63,
+      "peak_only": 0,
+      "guard_only": 0,
+      "neither": 1
+    },
+    {
+      "stratum": 12,
+      "family": "packomania",
+      "n": 8,
+      "valid": 64,
+      "both": 47,
+      "peak_only": 6,
+      "guard_only": 0,
+      "neither": 11
+    },
+    {
+      "stratum": 13,
+      "family": "packomania",
+      "n": 16,
+      "valid": 64,
+      "both": 48,
+      "peak_only": 1,
+      "guard_only": 0,
+      "neither": 15
+    },
+    {
+      "stratum": 14,
+      "family": "packomania",
+      "n": 24,
+      "valid": 64,
+      "both": 42,
+      "peak_only": 2,
+      "guard_only": 0,
+      "neither": 20
+    },
+    {
+      "stratum": 15,
+      "family": "packomania",
+      "n": 32,
+      "valid": 64,
+      "both": 43,
+      "peak_only": 4,
+      "guard_only": 0,
+      "neither": 17
+    }
+  ],
+  "families_secondary": [
+    {
+      "family": "grid",
+      "valid": 256,
+      "both": 219,
+      "peak_only": 11,
+      "guard_only": 1,
+      "neither": 25
+    },
+    {
+      "family": "uniform",
+      "valid": 256,
+      "both": 242,
+      "peak_only": 6,
+      "guard_only": 0,
+      "neither": 8
+    },
+    {
+      "family": "cluster",
+      "valid": 256,
+      "both": 254,
+      "peak_only": 0,
+      "guard_only": 0,
+      "neither": 2
+    },
+    {
+      "family": "packomania",
+      "valid": 256,
+      "both": 180,
+      "peak_only": 13,
+      "guard_only": 0,
+      "neither": 63
+    }
+  ],
+  "sizes_secondary": [
+    {
+      "n": 8,
+      "valid": 256,
+      "both": 219,
+      "peak_only": 6,
+      "guard_only": 1,
+      "neither": 30
+    },
+    {
+      "n": 16,
+      "valid": 256,
+      "both": 234,
+      "peak_only": 4,
+      "guard_only": 0,
+      "neither": 18
+    },
+    {
+      "n": 24,
+      "valid": 256,
+      "both": 226,
+      "peak_only": 5,
+      "guard_only": 0,
+      "neither": 25
+    },
+    {
+      "n": 32,
+      "valid": 256,
+      "both": 216,
+      "peak_only": 15,
+      "guard_only": 0,
+      "neither": 25
+    }
+  ],
+  "uniform_concentration_secondary": {
+    "uniform_peak_only": 6,
+    "all_peak_only": 30,
+    "uniform_net": 6,
+    "all_net": 29
+  },
+  "mcnemar_exact_two_sided_supplementary": 2.9802322387695312e-08,
+  "pilot_plus_confirmation_descriptive_only": {
+    "N": 1088,
+    "both": 948,
+    "peak_only": 34,
+    "guard_only": 1,
+    "neither": 105
+  },
+  "baseline_closed": 443,
+  "different_point_cases": 85,
+  "different_point_leaves": 94,
+  "tree_assignments": 70698,
+  "probe_assignments_per_arm": 629,
+  "total_physical_assignments": 71956,
+  "solver_checker_s": 421.2018205000204,
+  "checker_s": 37.602007800275715,
+  "median_peak_route_s": 0.2175886999903014,
+  "median_guard_route_s": 0.218814449992351,
+  "full_proofs_replayed": 3072,
+  "point_witnesses_replayed": 1258,
+  "frozen_hashes_unchanged": true,
+  "retries": 1,
+  "timeout_or_resource_rows": 0,
+  "case_index_sha256": "2fa2f5d8ee2a02cb5d9a2772383399ae1b628cafb80383ca3b79a081bc1f696c",
+  "manifest_sha256": "3ee2d9d32f42524cbbfbbfc6b070a5041ff97aad75f3a29d62cc69f4599adf87",
+  "per_case_sha256": "5eed6853750a3c05c375e4caa2e887743662f6f475e828ace652539ead0c061f"
+}

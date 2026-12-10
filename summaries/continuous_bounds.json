@@ -1,0 +1,60 @@
+{
+  "scope": "Recorded aggregate bounds, without point records, radii, permutations or cap coefficients.",
+  "results": [
+    {
+      "panel": "original",
+      "case": "grid-8-6022",
+      "active_leaves": 1,
+      "subintervals": 256,
+      "old_upper_units": 2722834948342,
+      "continuous_upper_units": 2722829291090,
+      "dense_lower_units": 2722829251258,
+      "continuous_witness_only_obstruction": true,
+      "refined_closed": true
+    },
+    {
+      "panel": "original",
+      "case": "grid-32-6024",
+      "active_leaves": 1,
+      "subintervals": 256,
+      "old_upper_units": 4968841249776,
+      "continuous_upper_units": 4968835841630,
+      "dense_lower_units": 4968835824938,
+      "continuous_witness_only_obstruction": true,
+      "refined_closed": true
+    },
+    {
+      "panel": "original",
+      "case": "packomania-16-6023",
+      "active_leaves": 3,
+      "subintervals": 768,
+      "old_upper_units": 4368330126819,
+      "continuous_upper_units": 4368136078914,
+      "dense_lower_units": 4368132850564,
+      "continuous_witness_only_obstruction": true,
+      "refined_closed": false
+    },
+    {
+      "panel": "transfer",
+      "case": "transfer-48-wide_jitter",
+      "active_leaves": 1,
+      "subintervals": 256,
+      "old_upper_units": 7952681077165,
+      "continuous_upper_units": 7952670666151,
+      "dense_lower_units": 7952670663508,
+      "continuous_witness_only_obstruction": true,
+      "refined_closed": true
+    },
+    {
+      "panel": "transfer",
+      "case": "transfer-112-wide_jitter",
+      "active_leaves": 1,
+      "subintervals": 256,
+      "old_upper_units": 12270200526037,
+      "continuous_upper_units": 12270176101164,
+      "dense_lower_units": 12270176087428,
+      "continuous_witness_only_obstruction": true,
+      "refined_closed": true
+    }
+  ]
+}

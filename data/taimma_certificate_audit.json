@@ -1,0 +1,26 @@
+{
+  "valid_proofs": 240,
+  "rejected": {
+    "missing_leaf": 240,
+    "lowered_ceiling": 240,
+    "wall_violation": 240,
+    "changed_bracket": 240
+  },
+  "cumulative_closures": {
+    "original": {
+      "12": 60,
+      "16": 63,
+      "20": 64
+    },
+    "dense": {
+      "12": 8,
+      "16": 8,
+      "20": 8
+    },
+    "transfer": {
+      "12": 6,
+      "16": 8,
+      "20": 8
+    }
+  }
+}

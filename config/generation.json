@@ -1,0 +1,21 @@
+{
+  "families": [
+    "grid",
+    "uniform",
+    "cluster",
+    "packomania"
+  ],
+  "sizes": [
+    8,
+    16,
+    24,
+    32
+  ],
+  "rng_namespace": 1,
+  "grid_jitter_sd": 0.015,
+  "cluster_sd": 0.045,
+  "packomania_jitter_sd": 0.005,
+  "move_halfwidth": 0.06,
+  "grid": 1099511627776,
+  "input_grid": 1048576
+}

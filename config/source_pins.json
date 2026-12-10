@@ -1,0 +1,18 @@
+{
+  "8": {
+    "url": "https://packomania.com/csqv/txt/csqv8.txt",
+    "sha256": "e0ef35a634a7dc1ba5480fbf33ba589f6fd7ae6499b644de6a74ca386b905fa5"
+  },
+  "16": {
+    "url": "https://packomania.com/csqv/txt/csqv16.txt",
+    "sha256": "1a7a5265e6d8f42b00b60692e91310fae6a3175336f2048d3c26798991f2b302"
+  },
+  "24": {
+    "url": "https://packomania.com/csqv/txt/csqv24.txt",
+    "sha256": "a0752fac9e84cd0883987f4dfa3d1a0ae99ea77e96975a9b96e9e1824a1501f9"
+  },
+  "32": {
+    "url": "https://packomania.com/csqv/txt/csqv32.txt",
+    "sha256": "d176475de5149a083f7a00d6a58e68fbbe87ec4641363b7b6f7e7e52228fc6ca"
+  }
+}

@@ -1,0 +1,689 @@
+{
+  "model": {
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "asset": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "size": 491400032
+  },
+  "case_seed": 6024,
+  "temperature": 0,
+  "policy": {
+    "A": "Probe then fallback",
+    "B": "Direct bank"
+  },
+  "records": [
+    {
+      "id": "grid-8-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 8 disks, 3 paths, minimum initial separation 0.3153, maximum center displacement 0.1164. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9421022000024095,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 138,
+        "prompt_ms": 1881.633,
+        "prompt_per_token_ms": 13.635021739130435,
+        "prompt_per_second": 73.34055046866206,
+        "predicted_n": 2,
+        "predicted_ms": 45.442,
+        "predicted_per_token_ms": 45.442,
+        "predicted_per_second": 22.00607367633467
+      },
+      "proof_s": 0.072612099989783,
+      "total_s": 2.0147142999921925,
+      "solved": true
+    },
+    {
+      "id": "grid-8-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 8 disks, 3 paths, minimum initial separation 0.3153, maximum center displacement 0.1164. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9935572000104003,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1904.666,
+        "prompt_per_token_ms": 13.70263309352518,
+        "prompt_per_second": 72.97867447625988,
+        "predicted_n": 2,
+        "predicted_ms": 71.519,
+        "predicted_per_token_ms": 71.519,
+        "predicted_per_second": 13.98229841021267
+      },
+      "proof_s": 0.1379795999964699,
+      "total_s": 2.13153680000687,
+      "solved": true
+    },
+    {
+      "id": "grid-16-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 16 disks, 3 paths, minimum initial separation 0.1421, maximum center displacement 0.1120. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9852035000221804,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1887.921,
+        "prompt_per_token_ms": 13.5821654676259,
+        "prompt_per_second": 73.62596210328715,
+        "predicted_n": 2,
+        "predicted_ms": 77.428,
+        "predicted_per_token_ms": 77.428,
+        "predicted_per_second": 12.91522446660123
+      },
+      "proof_s": 0.1713770999922417,
+      "total_s": 2.156580600014422,
+      "solved": true
+    },
+    {
+      "id": "grid-16-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 16 disks, 3 paths, minimum initial separation 0.1421, maximum center displacement 0.1120. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9557462999946438,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 140,
+        "prompt_ms": 1862.567,
+        "prompt_per_token_ms": 13.30405,
+        "prompt_per_second": 75.1650813098267,
+        "predicted_n": 2,
+        "predicted_ms": 77.215,
+        "predicted_per_token_ms": 77.215,
+        "predicted_per_second": 12.95085151848734
+      },
+      "proof_s": 0.1581148999975994,
+      "total_s": 2.113861199992243,
+      "solved": true
+    },
+    {
+      "id": "grid-24-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 24 disks, 3 paths, minimum initial separation 0.1316, maximum center displacement 0.2013. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.8868780999910086,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1833.807,
+        "prompt_per_token_ms": 13.192856115107913,
+        "prompt_per_second": 75.79859821671529,
+        "predicted_n": 2,
+        "predicted_ms": 38.605,
+        "predicted_per_token_ms": 38.605,
+        "predicted_per_second": 25.903380391141045
+      },
+      "proof_s": 0.4378769999893848,
+      "total_s": 2.3247550999803934,
+      "solved": true
+    },
+    {
+      "id": "grid-24-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 24 disks, 3 paths, minimum initial separation 0.1316, maximum center displacement 0.2013. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9150517000234686,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 140,
+        "prompt_ms": 1819.031,
+        "prompt_per_token_ms": 12.99307857142857,
+        "prompt_per_second": 76.96405393860798,
+        "predicted_n": 2,
+        "predicted_ms": 77.665,
+        "predicted_per_token_ms": 77.665,
+        "predicted_per_second": 12.875812785682095
+      },
+      "proof_s": 0.4459440000064205,
+      "total_s": 2.360995700029889,
+      "solved": true
+    },
+    {
+      "id": "grid-32-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 32 disks, 3 paths, minimum initial separation 0.0898, maximum center displacement 0.1404. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9397494999866467,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1867.641,
+        "prompt_per_token_ms": 13.43626618705036,
+        "prompt_per_second": 74.42543829354786,
+        "predicted_n": 2,
+        "predicted_ms": 47.352,
+        "predicted_per_token_ms": 47.352,
+        "predicted_per_second": 21.11843216759588
+      },
+      "proof_s": 0.448204699991038,
+      "total_s": 2.3879541999776848,
+      "solved": true
+    },
+    {
+      "id": "grid-32-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 32 disks, 3 paths, minimum initial separation 0.0898, maximum center displacement 0.1404. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.903857600002084,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 140,
+        "prompt_ms": 1840.661,
+        "prompt_per_token_ms": 13.147578571428571,
+        "prompt_per_second": 76.05963292534584,
+        "predicted_n": 2,
+        "predicted_ms": 43.515,
+        "predicted_per_token_ms": 43.515,
+        "predicted_per_second": 22.98058140870964
+      },
+      "proof_s": 0.4400483000208623,
+      "total_s": 2.3439059000229463,
+      "solved": true
+    },
+    {
+      "id": "uniform-8-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 8 disks, 3 paths, minimum initial separation 0.0998, maximum center displacement 0.1003. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.0359783000021707,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 138,
+        "prompt_ms": 1964.599,
+        "prompt_per_token_ms": 14.23622463768116,
+        "prompt_per_second": 70.24334228002763,
+        "predicted_n": 2,
+        "predicted_ms": 47.946,
+        "predicted_per_token_ms": 47.946,
+        "predicted_per_second": 20.856797230217328
+      },
+      "proof_s": 0.0495189999928697,
+      "total_s": 2.0854972999950405,
+      "solved": true
+    },
+    {
+      "id": "uniform-8-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 8 disks, 3 paths, minimum initial separation 0.0998, maximum center displacement 0.1003. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.012582499999553,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1932.53,
+        "prompt_per_token_ms": 13.903093525179855,
+        "prompt_per_second": 71.92643839940389,
+        "predicted_n": 2,
+        "predicted_ms": 49.53,
+        "predicted_per_token_ms": 49.53,
+        "predicted_per_second": 20.189783969311527
+      },
+      "proof_s": 0.0663287999923341,
+      "total_s": 2.078911299991887,
+      "solved": true
+    },
+    {
+      "id": "uniform-16-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 16 disks, 3 paths, minimum initial separation 0.0513, maximum center displacement 0.1230. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.99136549999821,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1938.287,
+        "prompt_per_token_ms": 13.944510791366907,
+        "prompt_per_second": 71.7128062046539,
+        "predicted_n": 2,
+        "predicted_ms": 37.079,
+        "predicted_per_token_ms": 37.079,
+        "predicted_per_second": 26.96944362037811
+      },
+      "proof_s": 0.1789915999979712,
+      "total_s": 2.170357099996181,
+      "solved": true
+    },
+    {
+      "id": "uniform-16-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 16 disks, 3 paths, minimum initial separation 0.0513, maximum center displacement 0.1230. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9154549000086263,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 140,
+        "prompt_ms": 1826.759,
+        "prompt_per_token_ms": 13.048278571428572,
+        "prompt_per_second": 76.63846188796661,
+        "predicted_n": 2,
+        "predicted_ms": 48.953,
+        "predicted_per_token_ms": 48.953,
+        "predicted_per_second": 20.427757236533
+      },
+      "proof_s": 0.1679486000211909,
+      "total_s": 2.0834035000298172,
+      "solved": true
+    },
+    {
+      "id": "uniform-24-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 24 disks, 3 paths, minimum initial separation 0.0409, maximum center displacement 0.1562. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.544940499996301,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 2429.86,
+        "prompt_per_token_ms": 17.481007194244604,
+        "prompt_per_second": 57.204941848501555,
+        "predicted_n": 2,
+        "predicted_ms": 98.025,
+        "predicted_per_token_ms": 98.025,
+        "predicted_per_second": 10.201479214486099
+      },
+      "proof_s": 0.7288750000006985,
+      "total_s": 3.2738154999969993,
+      "solved": true
+    },
+    {
+      "id": "uniform-24-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 24 disks, 3 paths, minimum initial separation 0.0409, maximum center displacement 0.1562. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.459083499998087,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 140,
+        "prompt_ms": 2347.979,
+        "prompt_per_token_ms": 16.77127857142857,
+        "prompt_per_second": 59.62574622686149,
+        "predicted_n": 2,
+        "predicted_ms": 92.885,
+        "predicted_per_token_ms": 92.885,
+        "predicted_per_second": 10.766000968940087
+      },
+      "proof_s": 0.6957264000084251,
+      "total_s": 3.154809900006512,
+      "solved": true
+    },
+    {
+      "id": "uniform-32-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 32 disks, 3 paths, minimum initial separation 0.0171, maximum center displacement 0.1371. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.323537900025258,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 2238.94,
+        "prompt_per_token_ms": 16.10748201438849,
+        "prompt_per_second": 62.08294996739529,
+        "predicted_n": 2,
+        "predicted_ms": 67.215,
+        "predicted_per_token_ms": 67.215,
+        "predicted_per_second": 14.877631481068214
+      },
+      "proof_s": 0.7666190000018105,
+      "total_s": 3.0901569000270683,
+      "solved": true
+    },
+    {
+      "id": "uniform-32-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 32 disks, 3 paths, minimum initial separation 0.0171, maximum center displacement 0.1371. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.8897007000050507,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 140,
+        "prompt_ms": 1804.103,
+        "prompt_per_token_ms": 12.88645,
+        "prompt_per_second": 77.60089085822705,
+        "predicted_n": 2,
+        "predicted_ms": 65.982,
+        "predicted_per_token_ms": 65.982,
+        "predicted_per_second": 15.155648510199752
+      },
+      "proof_s": 0.744072099972982,
+      "total_s": 2.6337727999780327,
+      "solved": true
+    },
+    {
+      "id": "cluster-8-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 8 disks, 3 paths, minimum initial separation 0.0145, maximum center displacement 0.1008. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9417330000142101,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 138,
+        "prompt_ms": 1869.828,
+        "prompt_per_token_ms": 13.549478260869565,
+        "prompt_per_second": 73.80357979450517,
+        "predicted_n": 2,
+        "predicted_ms": 49.96,
+        "predicted_per_token_ms": 49.96,
+        "predicted_per_second": 20.0160128102482
+      },
+      "proof_s": 0.0757718000095337,
+      "total_s": 2.017504800023744,
+      "solved": true
+    },
+    {
+      "id": "cluster-8-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 8 disks, 3 paths, minimum initial separation 0.0145, maximum center displacement 0.1008. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.1816997999849264,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 2060.894,
+        "prompt_per_token_ms": 14.826575539568344,
+        "prompt_per_second": 67.44645770233696,
+        "predicted_n": 2,
+        "predicted_ms": 98.624,
+        "predicted_per_token_ms": 98.624,
+        "predicted_per_second": 10.139519792342636
+      },
+      "proof_s": 0.0688227000064216,
+      "total_s": 2.250522499991348,
+      "solved": true
+    },
+    {
+      "id": "cluster-16-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 16 disks, 3 paths, minimum initial separation 0.0327, maximum center displacement 0.1509. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9779330000164919,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1900.855,
+        "prompt_per_token_ms": 13.67521582733813,
+        "prompt_per_second": 73.12498849202069,
+        "predicted_n": 2,
+        "predicted_ms": 52.768,
+        "predicted_per_token_ms": 52.768,
+        "predicted_per_second": 18.950879320800485
+      },
+      "proof_s": 0.2185527000110596,
+      "total_s": 2.1964857000275515,
+      "solved": true
+    },
+    {
+      "id": "cluster-16-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 16 disks, 3 paths, minimum initial separation 0.0327, maximum center displacement 0.1509. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.024898600007873,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 140,
+        "prompt_ms": 1936.453,
+        "prompt_per_token_ms": 13.831807142857143,
+        "prompt_per_second": 72.2971329539111,
+        "predicted_n": 2,
+        "predicted_ms": 66.824,
+        "predicted_per_token_ms": 66.824,
+        "predicted_per_second": 14.964683347300372
+      },
+      "proof_s": 0.2430399000004399,
+      "total_s": 2.267938500008313,
+      "solved": true
+    },
+    {
+      "id": "cluster-24-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 24 disks, 3 paths, minimum initial separation 0.0102, maximum center displacement 0.1175. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9507762000139337,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1887.238,
+        "prompt_per_token_ms": 13.577251798561152,
+        "prompt_per_second": 73.65260767322404,
+        "predicted_n": 2,
+        "predicted_ms": 42.97,
+        "predicted_per_token_ms": 42.97,
+        "predicted_per_second": 23.27205026762858
+      },
+      "proof_s": 0.2891818000061903,
+      "total_s": 2.239958000020124,
+      "solved": true
+    },
+    {
+      "id": "cluster-24-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 24 disks, 3 paths, minimum initial separation 0.0102, maximum center displacement 0.1175. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.0049401999858674,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 140,
+        "prompt_ms": 1918.553,
+        "prompt_per_token_ms": 13.70395,
+        "prompt_per_second": 72.97166145527383,
+        "predicted_n": 2,
+        "predicted_ms": 44.32,
+        "predicted_per_token_ms": 44.32,
+        "predicted_per_second": 22.56317689530686
+      },
+      "proof_s": 0.2939362000033725,
+      "total_s": 2.29887639998924,
+      "solved": true
+    },
+    {
+      "id": "cluster-32-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 32 disks, 3 paths, minimum initial separation 0.0038, maximum center displacement 0.1336. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9355869999853894,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1867.561,
+        "prompt_per_token_ms": 13.435690647482014,
+        "prompt_per_second": 74.42862642773115,
+        "predicted_n": 2,
+        "predicted_ms": 47.744,
+        "predicted_per_token_ms": 47.744,
+        "predicted_per_second": 20.945040214477213
+      },
+      "proof_s": 0.5413914000091609,
+      "total_s": 2.4769783999945503,
+      "solved": true
+    },
+    {
+      "id": "cluster-32-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 32 disks, 3 paths, minimum initial separation 0.0038, maximum center displacement 0.1336. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.027337399980752,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 140,
+        "prompt_ms": 1963.465,
+        "prompt_per_token_ms": 14.02475,
+        "prompt_per_second": 71.30251876147526,
+        "predicted_n": 2,
+        "predicted_ms": 45.55,
+        "predicted_per_token_ms": 45.55,
+        "predicted_per_second": 21.953896816684964
+      },
+      "proof_s": 0.549907099979464,
+      "total_s": 2.5772444999602158,
+      "solved": true
+    },
+    {
+      "id": "packomania-8-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 8 disks, 3 paths, minimum initial separation 0.3455, maximum center displacement 0.1408. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.0649806000001263,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 138,
+        "prompt_ms": 1995.898,
+        "prompt_per_token_ms": 14.463028985507245,
+        "prompt_per_second": 69.14180985200647,
+        "predicted_n": 2,
+        "predicted_ms": 51.289,
+        "predicted_per_token_ms": 51.289,
+        "predicted_per_second": 19.497358107976368
+      },
+      "proof_s": 0.0863086000026669,
+      "total_s": 2.1512892000027932,
+      "solved": true
+    },
+    {
+      "id": "packomania-8-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 8 disks, 3 paths, minimum initial separation 0.3455, maximum center displacement 0.1408. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.069877000001725,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1867.25,
+        "prompt_per_token_ms": 13.433453237410072,
+        "prompt_per_second": 74.44102289463113,
+        "predicted_n": 2,
+        "predicted_ms": 179.205,
+        "predicted_per_token_ms": 179.205,
+        "predicted_per_second": 5.5802014452721735
+      },
+      "proof_s": 0.0847092999902088,
+      "total_s": 2.1545862999919336,
+      "solved": true
+    },
+    {
+      "id": "packomania-16-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 16 disks, 3 paths, minimum initial separation 0.1937, maximum center displacement 0.1391. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9789919999893755,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1900.144,
+        "prompt_per_token_ms": 13.670100719424461,
+        "prompt_per_second": 73.1523505586945,
+        "predicted_n": 2,
+        "predicted_ms": 62.3,
+        "predicted_per_token_ms": 62.3,
+        "predicted_per_second": 16.051364365971107
+      },
+      "proof_s": 0.2405120000184979,
+      "total_s": 2.2195040000078734,
+      "solved": true
+    },
+    {
+      "id": "packomania-16-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 16 disks, 3 paths, minimum initial separation 0.1937, maximum center displacement 0.1391. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9396150000102352,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 140,
+        "prompt_ms": 1874.038,
+        "prompt_per_token_ms": 13.385985714285715,
+        "prompt_per_second": 74.70499530959351,
+        "predicted_n": 2,
+        "predicted_ms": 46.118,
+        "predicted_per_token_ms": 46.118,
+        "predicted_per_second": 21.68350752417711
+      },
+      "proof_s": 0.3174697000067681,
+      "total_s": 2.2570847000170033,
+      "solved": true
+    },
+    {
+      "id": "packomania-24-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 24 disks, 3 paths, minimum initial separation 0.1776, maximum center displacement 0.1165. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.9354945999803022,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1881.762,
+        "prompt_per_token_ms": 13.537856115107914,
+        "prompt_per_second": 73.86693960235142,
+        "predicted_n": 2,
+        "predicted_ms": 35.933,
+        "predicted_per_token_ms": 35.933,
+        "predicted_per_second": 27.829571702891492
+      },
+      "proof_s": 0.3891673999896738,
+      "total_s": 2.324661999969976,
+      "solved": true
+    },
+    {
+      "id": "packomania-24-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 24 disks, 3 paths, minimum initial separation 0.1776, maximum center displacement 0.1165. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.0642225999908987,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 140,
+        "prompt_ms": 1998.314,
+        "prompt_per_token_ms": 14.27367142857143,
+        "prompt_per_second": 70.05905978740078,
+        "predicted_n": 2,
+        "predicted_ms": 47.852,
+        "predicted_per_token_ms": 47.852,
+        "predicted_per_second": 20.89776811836496
+      },
+      "proof_s": 0.4535471000126563,
+      "total_s": 2.517769700003555,
+      "solved": true
+    },
+    {
+      "id": "packomania-32-6024",
+      "tolerance": 0.001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.001. 32 disks, 3 paths, minimum initial separation 0.1310, maximum center displacement 0.1425. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 2.008018299995456,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 139,
+        "prompt_ms": 1940.738,
+        "prompt_per_token_ms": 13.962143884892086,
+        "prompt_per_second": 71.62223855048956,
+        "predicted_n": 2,
+        "predicted_ms": 48.53,
+        "predicted_per_token_ms": 48.53,
+        "predicted_per_second": 20.605810838656502
+      },
+      "proof_s": 0.7022523999912664,
+      "total_s": 2.7102706999867223,
+      "solved": true
+    },
+    {
+      "id": "packomania-32-6024",
+      "tolerance": 0.0001,
+      "prompt": "<|im_start|>system\nChoose a certificate route.<|im_end|>\n<|im_start|>user\nRadius-sum proof in a unit square. Target gap 0.0001. 32 disks, 3 paths, minimum initial separation 0.1310, maximum center displacement 0.1425. Choose A for a fast probe of up to four splits, then the exact bank if its checked gap is too wide. Choose B for the bank directly. Both routes require a checked proof. The probe saves time if it meets the goal, but it adds work on fallback. The bank tends to meet smaller gaps. Minimize checked runtime. Return A or B.<|im_end|>\n<|im_start|>assistant\n",
+      "choice": "B",
+      "inference_s": 1.8205485000216868,
+      "server": {
+        "cache_n": 0,
+        "prompt_n": 140,
+        "prompt_ms": 1753.496,
+        "prompt_per_token_ms": 12.52497142857143,
+        "prompt_per_second": 79.84050148959564,
+        "predicted_n": 2,
+        "predicted_ms": 49.65,
+        "predicted_per_token_ms": 49.65,
+        "predicted_per_second": 20.14098690835851
+      },
+      "proof_s": 1.0231103000114672,
+      "total_s": 2.843658800033154,
+      "solved": true
+    }
+  ]
+}

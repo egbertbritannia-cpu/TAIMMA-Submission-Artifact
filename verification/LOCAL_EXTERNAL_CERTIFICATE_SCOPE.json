@@ -1,0 +1,115 @@
+{
+  "status": "PASS_COMPLETE_SAVED_CERTIFICATE_SCOPE",
+  "delivery_files_checked": 54,
+  "public_output_verification": {
+    "primary": {
+      "N": 1024,
+      "peak_closed": 925,
+      "guard_closed": 896,
+      "baseline_closed": 443,
+      "delta": 0.0283203125,
+      "SE": 0.005281927505823353,
+      "df": 63,
+      "CI95": [
+        0.01776522262245781,
+        0.03887540237754219
+      ],
+      "p_two_sided": 1.2483417279222667e-06
+    },
+    "secondary": {
+      "conditional_cases": 581,
+      "conditional_peak": 482,
+      "conditional_guard": 453,
+      "conditional_delta": 0.04991394148020654,
+      "Welch_Satterthwaite_df": 450.59683386642683,
+      "Welch_Satterthwaite_CI95": [
+        0.01794004331709188,
+        0.03870058168290812
+      ],
+      "pre_R1_N": 924,
+      "pre_R1_delta": 0.024891774891774892,
+      "pre_R1_exact_sign_p": 1.5497207641601562e-06,
+      "bootstrap_recomputed_in_this_default_command": false,
+      "bootstrap_command": "python -B secondary_sensitivity.py --root . --output ../secondary_results",
+      "scope": "Post hoc summaries, not replacement primary inference"
+    },
+    "R1_retained_index_rows_checked": 924,
+    "fixed_query_recorded_bound_arithmetic_cases": 31,
+    "continuous_recorded_bound_arithmetic_cases": 5,
+    "recorded_tightened_closures": 4,
+    "routing": {
+      "scope": "Descriptive secondary summaries only; no separate pre/post-R1 hypothesis tests; no new solver/model calls",
+      "R1_counts": {
+        "pre_R1_924": {
+          "N": 924,
+          "both": 825,
+          "peak_only": 24,
+          "guard_only": 1,
+          "neither": 74
+        },
+        "R1_100": {
+          "N": 100,
+          "both": 70,
+          "peak_only": 6,
+          "guard_only": 0,
+          "neither": 24
+        }
+      },
+      "TV": {
+        "label_pre": 0.44704913785049855,
+        "label_post": 0.45709179038854525,
+        "order_pre": 0.5681254562486903,
+        "order_post": 0.5864725935143522
+      },
+      "TV_probability_source": "Pre: recomputed float64 softmax of saved restricted A/B/C logits at T=.7; post: logged float32 nucleus-normalized probabilities. Both remapped to semantic routes before 90-pair within-request/seed averaging, then 160-group equal averaging.",
+      "pre_probability_max_abs_difference_vs_logged_float32": 8.447405791534024e-07,
+      "max_same_prompt_cross_seed_pre_TV": 0.0,
+      "calls": 5760,
+      "request_seed_groups": 160,
+      "small_models": {
+        "Qwen_token_change_requests": 32,
+        "Qwen_route_change_requests": 32,
+        "Smol_token_change_requests": 0,
+        "Smol_route_change_requests": 32
+      }
+    },
+    "geometric_certificates_checked": 0,
+    "interpretation": "Consistency of recorded numerical outcomes and aggregate bounds, not certificate feasibility or continuous-domain validity"
+  },
+  "external_input_geometric_verification": {
+    "confirmation": {
+      "pairs": 1024,
+      "peak_closed": 925,
+      "guard_closed": 896,
+      "baseline_closed": 443,
+      "delta": 0.0283203125,
+      "se": 0.005281927505823353,
+      "df": 63,
+      "ci95": [
+        0.01776522262245781,
+        0.03887540237754219
+      ],
+      "p_two_sided": 1.2483417279222667e-06,
+      "probe_assignments_per_arm": 629,
+      "full_proofs_geometrically_checked": 3072,
+      "probe_witnesses_geometrically_checked": 1258
+    },
+    "fixed_queries": {
+      "discordant_pairs": 31,
+      "point_records": 64,
+      "point_certificates_geometrically_checked": 64,
+      "public_only_scope": "Arithmetic of recorded bounds and query identities. Feasibility and upper-bound validity require external geometry."
+    },
+    "development": {
+      "point_enclosures_geometrically_checked": 13515,
+      "continuous_obstructions": 5,
+      "tightened_brackets_closed": 4
+    },
+    "scope": "Geometric checking of separately supplied original saved certificates, not producer or inference reruns"
+  },
+  "full_geometric_verification_completed": true,
+  "all_delivery_inputs_unchanged_after_replay": true,
+  "solver_calls": 0,
+  "LLM_inference_calls": 0,
+  "scope_note": "Default checks stored public outputs, primary/sensitivity statistics, R1 provenance, aggregate-bound arithmetic and routing records. It does not verify geometry. Certificate bodies and geometry are external prerequisites. No mode reruns scientific optimization or LLM inference."
+}
